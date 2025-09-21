@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Desktop_App_Manish")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c4c9ce9256a470abe5da2f90bfa7caf409f73ed6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cd5d11febd5ab00e1556360bee90c4b6086afc8e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Desktop_App_Manish")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Desktop_App_Manish")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -42,6 +42,11 @@
             BtnSave = new Button();
             BtnClear = new Button();
             BtnExit = new Button();
+            menuStrip1 = new MenuStrip();
+            rEPORTSToolStripMenuItem = new ToolStripMenuItem();
+            menuStrip2 = new MenuStrip();
+            menuStrip3 = new MenuStrip();
+            menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
             // lblName
@@ -196,11 +201,43 @@
             BtnExit.UseWaitCursor = true;
             BtnExit.Click += BtnExit_Click;
             // 
+            // menuStrip1
+            // 
+            menuStrip1.Items.AddRange(new ToolStripItem[] { rEPORTSToolStripMenuItem });
+            menuStrip1.Location = new Point(0, 48);
+            menuStrip1.Name = "menuStrip1";
+            menuStrip1.Size = new Size(723, 24);
+            menuStrip1.TabIndex = 14;
+            menuStrip1.Text = "menuStrip1";
+            // 
+            // rEPORTSToolStripMenuItem
+            // 
+            rEPORTSToolStripMenuItem.Name = "rEPORTSToolStripMenuItem";
+            rEPORTSToolStripMenuItem.Size = new Size(67, 20);
+            rEPORTSToolStripMenuItem.Text = "REPORTS";
+            rEPORTSToolStripMenuItem.Click += rEPORTSToolStripMenuItem_Click;
+            // 
+            // menuStrip2
+            // 
+            menuStrip2.Location = new Point(0, 24);
+            menuStrip2.Name = "menuStrip2";
+            menuStrip2.Size = new Size(723, 24);
+            menuStrip2.TabIndex = 15;
+            menuStrip2.Text = "menuStrip2";
+            // 
+            // menuStrip3
+            // 
+            menuStrip3.Location = new Point(0, 0);
+            menuStrip3.Name = "menuStrip3";
+            menuStrip3.Size = new Size(723, 24);
+            menuStrip3.TabIndex = 16;
+            menuStrip3.Text = "menuStrip3";
+            // 
             // PD_Window
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(723, 384);
             Controls.Add(BtnExit);
             Controls.Add(BtnClear);
             Controls.Add(BtnSave);
@@ -215,10 +252,16 @@
             Controls.Add(lblContact);
             Controls.Add(lblCountry);
             Controls.Add(lblName);
+            Controls.Add(menuStrip1);
+            Controls.Add(menuStrip2);
+            Controls.Add(menuStrip3);
+            MainMenuStrip = menuStrip1;
             Name = "PD_Window";
             Text = "PD_Window";
             UseWaitCursor = true;
             Load += PD_Window_Load;
+            menuStrip1.ResumeLayout(false);
+            menuStrip1.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -239,5 +282,9 @@
         private Button BtnSave;
         private Button BtnClear;
         private Button BtnExit;
+        private MenuStrip menuStrip1;
+        private ToolStripMenuItem rEPORTSToolStripMenuItem;
+        private MenuStrip menuStrip2;
+        private MenuStrip menuStrip3;
     }
 }
